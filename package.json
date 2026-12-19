@@ -1,0 +1,15 @@
+
+{
+  "name": "assignment1-seitkalikorkem",
+  "version": "1.0.0",
+  "description": "Movies REST API using pure Node.js",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Korkem Seitkali",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {}
+}
