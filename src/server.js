@@ -20,15 +20,20 @@ const server = createServer(async (req, res) => {
     } catch (error) {
         console.error(error);
 
-        res.statusCode = 500;
-        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        if (!res.headersSent) {
+            res.writeHead(500, {
+                'Content-Type': 'application/json; charset=utf-8'
+            });
 
-        res.end(JSON.stringify({
-            error: {
-                status: 500,
-                message: 'Internal Server Error'
-            }
-        }));
+            res.end(JSON.stringify({
+                error: {
+                    status: 500,
+                    message: 'Internal Server Error'
+                }
+            }));
+        } else {
+            res.destroy();
+        }
     }
 });
 

@@ -7,6 +7,7 @@ async function router(req, res) {
     const path = url.pathname;
     const method = req.method;
 
+    // GET API information
     if (path === '/') {
         if (method === 'GET') {
             return sendJson(res, 200, {
@@ -36,12 +37,17 @@ async function router(req, res) {
         });
     }
 
+    // GET all movies and POST new movie
     if (path === '/api/movies') {
         if (method === 'GET') {
             return handlers.getMovies(req, res, url);
         }
 
-        res.setHeader('Allow', 'GET');
+        if (method === 'POST') {
+            return handlers.createMovie(req, res);
+        }
+
+        res.setHeader('Allow', 'GET, POST');
 
         return sendJson(res, 405, {
             error: {
@@ -51,6 +57,7 @@ async function router(req, res) {
         });
     }
 
+    // Routes for one movie
     if (/^\/api\/movies\/[^/]+$/.test(path)) {
         const id = path.split('/')[3];
 
@@ -58,7 +65,19 @@ async function router(req, res) {
             return handlers.getMovie(req, res, id);
         }
 
-        res.setHeader('Allow', 'GET');
+        if (method === 'PUT') {
+            return handlers.updateMovie(req, res, id);
+        }
+
+        if (method === 'PATCH') {
+            return handlers.patchMovie(req, res, id);
+        }
+
+        if (method === 'DELETE') {
+            return handlers.deleteMovie(req, res, id);
+        }
+
+        res.setHeader('Allow', 'GET, PUT, PATCH, DELETE');
 
         return sendJson(res, 405, {
             error: {
@@ -68,6 +87,7 @@ async function router(req, res) {
         });
     }
 
+    // Unknown route
     return sendJson(res, 404, {
         error: {
             status: 404,

@@ -1,48 +1,47 @@
-
 [
-    {
-        "id": "bcd56e10-4321-4c81-9234-123456789001",
-        "title": "Interstellar",
-        "genre": "Sci-Fi",
-        "year": 2014,
-        "rating": 8.7,
-        "createdAt": "2026-12-19T10:00:00.000Z",
-        "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
-    {
-        "id": "bcd56e10-4321-4c81-9234-123456789002",
-        "title": "Inception",
-        "genre": "Sci-Fi",
-        "year": 2010,
-        "rating": 8.8,
-        "createdAt": "2026-12-19T10:00:00.000Z",
-        "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
-    {
-        "id": "bcd56e10-4321-4c81-9234-123456789003",
-        "title": "Titanic",
-        "genre": "Romance",
-        "year": 1997,
-        "rating": 7.9,
-        "createdAt": "2026-12-19T10:00:00.000Z",
-        "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
-    {
-        "id": "bcd56e10-4321-4c81-9234-123456789004",
-        "title": "The Shawshank Redemption",
-        "genre": "Drama",
-        "year": 1994,
-        "rating": 9.3,
-        "createdAt": "2026-12-19T10:00:00.000Z",
-        "updatedAt": "2026-12-19T10:00:00.000Z"
-    },
-    {
-        "id": "bcd56e10-4321-4c81-9234-123456789005",
-        "title": "The Dark Knight",
-        "genre": "Action",
-        "year": 2008,
-        "rating": 9.0,
-        "createdAt": "2026-12-19T10:00:00.000Z",
-        "updatedAt": "2026-12-19T10:00:00.000Z"
-    }
+  {
+    "id": "bcd56e10-4321-4c81-9234-123456789001",
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7,
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "bcd56e10-4321-4c81-9234-123456789002",
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "bcd56e10-4321-4c81-9234-123456789003",
+    "title": "Titanic",
+    "genre": "Romance",
+    "year": 1997,
+    "rating": 7.9,
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "bcd56e10-4321-4c81-9234-123456789004",
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 9.3,
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  },
+  {
+    "id": "bcd56e10-4321-4c81-9234-123456789005",
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9,
+    "createdAt": "2026-12-19T10:00:00.000Z",
+    "updatedAt": "2026-12-19T10:00:00.000Z"
+  }
 ]
